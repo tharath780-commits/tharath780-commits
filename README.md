@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/tharath780-commits/tharath780-commits/main/assets/hero.svg" alt="RothRoth — Software Development Student and Full-Stack Learner" width="100%" />
-
+# Hi, I'm RothRoth 👋
 
 [![GitHub](https://img.shields.io/badge/GitHub-tharath780--commits-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tharath780-commits)
 
