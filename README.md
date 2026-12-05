@@ -13,8 +13,11 @@ I build with **React, Next.js, and Java** — learning in public, one commit at 
 ---
 
 ## 👨‍💻 About Me
+
 - 🎓 Studying software development at **ISTAD**
 - 🌱 Currently learning **Next.js**, **Spring Boot**
+- 🚀 Future focus: going deep into **Microservices** and **DevOps**
+
 ## 🛠️ Tech Stack
 
 <div align="center">
