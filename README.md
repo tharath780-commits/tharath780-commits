@@ -1,8 +1,6 @@
 <div align="center">
 
-# Hi, I'm RothRoth 👋
-
-### Software development student · Full-stack learner
+<img src="https://raw.githubusercontent.com/tharath780-commits/tharath780-commits/main/assets/hero.svg" alt="RothRoth — Software Development Student and Full-Stack Learner" width="100%" />
 
 I build with **React, Next.js, and Java** — learning in public, one commit at a time.
 
