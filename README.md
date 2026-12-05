@@ -15,7 +15,7 @@ I build with **React, Next.js, and Java** — learning in public, one commit at 
 ## 👨‍💻 About Me
 
 - 🎓 Studying software development at **ISTAD**
-- 🌱 Currently learning **Next.js**, **Spring Boot**
+- 🌱 Currently learning **Next.js**, **Spring Boot**, **Postgres SQL**
 - 🚀 Future focus: going deep into **Microservices** and **DevOps**
 
 ## 🛠️ Tech Stack
