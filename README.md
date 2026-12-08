@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm RothRoth 👋
+# Hi, I'm Tharath 👋
 
 [![GitHub](https://img.shields.io/badge/GitHub-tharath780--commits-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tharath780-commits)
 
